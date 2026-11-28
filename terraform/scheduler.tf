@@ -17,6 +17,9 @@ locals {
     deliver = { schedule = "* * * * *", deadline = "300s" }
     agents  = { schedule = "*/5 * * * *", deadline = "600s" }
     tickets = { schedule = "*/10 * * * *", deadline = "600s" }
+    # Re-scores only the records something happened to since the last pass,
+    # so a health drop is seen within minutes (backend services/health/live.py).
+    health = { schedule = "*/2 * * * *", deadline = "300s" }
   }
 }
 
