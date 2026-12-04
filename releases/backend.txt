@@ -1,1 +1,1 @@
-asia-south1-docker.pkg.dev/revenact-prod/revenact/backend@sha256:dafce723a6db9cafa07d9cc0b7e08035caaa61b6a2b1475b7e4266cc60a55b5f
+asia-south1-docker.pkg.dev/revenact-prod/revenact/backend@sha256:42db4e0682dd638a79d6ed76e8701749bbb0fb9bf710f87c9f400e54dd342ebc
